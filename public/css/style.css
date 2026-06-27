@@ -1,0 +1,91 @@
+/* body
+{
+    background-color: rgb(172, 142, 147);
+} */
+
+.navbar
+{
+    height: 5rem;
+background-color: white;
+}
+.fa-compass
+{
+    color: rgb(219, 97, 97);
+    font-size: 2rem;
+}
+
+.nav-link
+{
+    color: #222222 !important;
+}
+
+.f-info-links a
+{
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover{
+  
+text-decoration: underline;
+}
+
+.f-info-links
+{
+    width: 100%;
+}
+.f-info-socials,
+.f-info-links,
+.f-info-brands
+{
+    width: 100%;
+    font-size: 1.3rem;
+    margin-right: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.f-info-socials i
+{
+ margin-right: 1rem;
+}
+
+.f-info{
+
+    align-items: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+/*cards*/
+
+.card
+{
+    border: none !important;
+    margin: 2rem;
+}
+.card-img-top
+{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover;
+}
+
+.listing-link
+{
+    text-decoration: none;
+}
+
+.card-img-overlay
+{
+    opacity: 0;
+}
+
+.card-img-overlay:hover
+{
+    opacity: 0.2;
+    background-color: rgb(214, 209, 209);
+}
